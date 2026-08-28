@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Next.js build output
+.next/
+out/
+
+# Python virtual environment
+backend/venv/
+backend/env/
+backend/.env
+backend/db.sqlite3
+backend/__pycache__/
+backend/blog/__pycache__/
+backend/config/__pycache__/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
